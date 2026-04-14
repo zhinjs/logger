@@ -9,6 +9,7 @@
   "exports": {
     ".": {
       "types": "./lib/index.d.ts",
+      "development": "./src/index.ts",
       "import": "./lib/index.js",
       "default": "./lib/index.js"
     }
