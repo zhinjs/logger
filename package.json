@@ -36,7 +36,7 @@
   "devDependencies": {
     "@types/node": "^24.3.0",
     "typescript": "^6.0.0",
-    "zhin.js": "^1.0.68"
+    "zhin.js": "workspace:*"
   },
   "files": [
     "lib"
@@ -50,6 +50,6 @@
     "directory": "basic/logger"
   },
   "peerDependencies": {
-    "zhin.js": "^1.0.68"
+    "zhin.js": "workspace:*"
   }
 }
